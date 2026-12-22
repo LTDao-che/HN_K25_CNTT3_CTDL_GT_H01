@@ -4,8 +4,8 @@
 - **Họ tên:** Lê Tuấn Đạo
 - **Lớp:** CNTT3
 - **Link repository:** https://github.com/LTDao-che/HN_K25_CNTT3_CTDL_GT_H01
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Claude
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://claude.ai/share/2680f64d-dd44-4f03-ad2f-3f328bf710fb
 
 ## 4.6. Đơn giặt rời hàng chờ
 
